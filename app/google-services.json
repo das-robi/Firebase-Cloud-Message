@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "531352299952",
+    "project_id": "cloud-messaging-f51ea",
+    "storage_bucket": "cloud-messaging-f51ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531352299952:android:de480920d3f0a78b570e75",
+        "android_client_info": {
+          "package_name": "com.devrobin.cloudmessagingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzdcrzW-MsHXbURLml4cWOK_GYe7HM928"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

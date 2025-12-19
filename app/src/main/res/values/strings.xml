@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Cloud Messaging App</string>
+    <string name="default_notification_channel_id">fcm_default_channel</string>
+    <string name="fm_message">FCM Messaging</string>
+</resources>
