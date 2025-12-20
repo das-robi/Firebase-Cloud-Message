@@ -1,10 +1,13 @@
 package com.devrobin.cloudmessagingapp;
 
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
 import android.app.PendingIntent;
-import android.app.Service;
+import android.content.Context;
 import android.content.Intent;
 import android.media.RingtoneManager;
 import android.net.Uri;
+import android.os.Build;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -54,7 +57,7 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
 
     private void scheduleJob() {
 
-        OneTimeWorkRequest workRequest = new OneTimeWorkRequest(Mywork.class);
+        OneTimeWorkRequest workRequest = new OneTimeWorkRequest.Builder(MyWork.class).build();
 
         WorkManager.getInstance(this).beginWith(workRequest).enqueue();
     }
@@ -84,6 +87,18 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
                 .setSound(defaultSoundUri)
                 .setContentIntent(pendingIntent);
 
+        NotificationManager notificationManager = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O){
+
+            NotificationChannel notificationChannel = new NotificationChannel(channelId, "Notification Channel", NotificationManager.IMPORTANCE_DEFAULT);
+
+            notificationManager.createNotificationChannel(notificationChannel);
+
+        }
+
+
+        notificationManager.notify(0, notificationBuilder.build());
 
     }
 }

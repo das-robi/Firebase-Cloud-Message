@@ -2,4 +2,6 @@
     <string name="app_name">Cloud Messaging App</string>
     <string name="default_notification_channel_id">fcm_default_channel</string>
     <string name="fm_message">FCM Messaging</string>
+    <string name="default_notification_channel_name">Sport09</string>
+    <string name="msg_token">FCM:Registration token: %s</string>
 </resources>
